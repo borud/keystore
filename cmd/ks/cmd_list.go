@@ -14,6 +14,7 @@ func (a *listCmd) Run() error {
 
 	if len(keys) == 0 {
 		fmt.Printf("*** no keys for service [%s]\n", opt.ServiceName)
+		return nil
 	}
 
 	fmt.Printf("\nkeys for service [%s]\n", opt.ServiceName)
