@@ -1,4 +1,4 @@
-# ks - demo application using `github.com/99designs/keyring`
+# ks - demo application using github.com/99designs/keyring
 
 This is just a simple demo of keyring access that is hopefully usable across different platforms.
 
